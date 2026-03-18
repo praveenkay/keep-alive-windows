@@ -1,3 +1,12 @@
+# Keep-Alive Windows - Requirements
+#
+# CORE DEPENDENCIES (Required for all interfaces)
+# Install with: pip install -r requirements.txt
+#
+# For Portable App: launcher.bat installs these automatically
+# For Python Scripts: Run: pip install -r requirements.txt
+
+# Core Activity Simulation (all versions)
 pyautogui==0.9.53
 PyGetWindow==0.0.9
 pymsgbox==1.0.9
@@ -6,12 +15,19 @@ pyscreeze==1.0.10
 pytweening==1.0.7
 pynput==1.7.6
 
-# Optional: For GUI interface (v1.1.0+)
-# Tkinter is usually built-in with Python
-
-# Optional: For System Tray integration (v1.2.0+)
-# pystray==0.17.3
-# Pillow==10.0.0
-
-# Optional: For Remote Control API (v2.0.0+)
-# flask==3.0.0
+# OPTIONAL DEPENDENCIES
+#
+# For GUI Interface (v1.1.0+)
+#   Tkinter is built-in with Python - no installation needed
+#
+# For System Tray Integration (v1.2.0+)
+#   Install with: pip install pystray Pillow
+#   - pystray==0.17.3
+#   - Pillow==10.0.0
+#
+# For Remote Control API (v2.0.0+)
+#   Install with: pip install flask
+#   - flask==3.0.0
+#
+# Note: The portable app launcher (launcher.bat) automatically
+#       installs optional dependencies on first use

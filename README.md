@@ -98,13 +98,28 @@
 
 ## 🚀 Quick Start
 
+### ⚠️ Windows 11 Users - Important!
+
+This app requires **Python 3.7+** installed on your system.
+
+**If you're getting an error:** "This app can't run on your PC" or "Unable to validate publisher"
+
+**Quick Fix:**
+1. Install Python: https://www.python.org/downloads/
+2. During installation, **CHECK "Add Python to PATH"**
+3. Restart your computer
+4. Run the launcher again
+
+Python is FREE and takes just a few minutes to install.
+
 ### 30-Second Setup
 
 ```bash
-# 1. Extract the folder
-# 2. Double-click: start.bat
-# 3. Choose your scenario
-# Done! Your PC is now active 🎉
+# 1. Make sure Python is installed (see above for Windows 11)
+# 2. Extract the KeepAlive-Portable folder
+# 3. Double-click: KeepAlivePortable/launcher.bat
+# 4. Choose your interface (CLI, GUI, Tray, or API)
+# 5. Done! Your PC is now active 🎉
 ```
 
 ### Command Examples
@@ -130,52 +145,91 @@ start.bat
 
 ## 📦 Installation
 
-### Option 1: Python Version (Easiest)
+### ⭐ Option 1: Portable App (Recommended)
+
+**Best for:** Most users, especially Windows 11
 
 **Requirements:**
 - Windows 7 or later
-- Python 3.7+ (will auto-install dependencies)
+- Python 3.7+ (free, from python.org)
+- 30 MB disk space
 
 **Steps:**
-```bash
-# 1. Download and extract the repository
-git clone https://github.com/praveenkay/keep-alive-windows.git
-cd keep-alive-windows
+1. **Install Python** (if not already installed)
+   - Download: https://www.python.org/downloads/
+   - During installation, CHECK "Add Python to PATH"
+   - Restart your computer
 
-# 2. Run the launcher
-start.bat
+2. **Download Portable App**
+   - Go to: https://github.com/praveenkay/keep-alive-windows/releases
+   - Download: `KeepAlive-Portable-v2.0.0.zip`
+   - Extract to any folder
 
-# That's it!
-```
+3. **Run the Launcher**
+   - Double-click: `KeepAlivePortable/launcher.bat`
+   - Choose your interface
+   - That's it!
 
-**First run:** Will automatically install `pyautogui` (1-2 minutes)
+**Includes:** CLI, GUI, System Tray, and REST API
 
-### Option 2: Standalone .EXE (No Python)
+### Option 2: Source Code (Python Scripts)
+
+**Best for:** Developers, advanced users
 
 **Requirements:**
 - Windows 7 or later
-- Nothing else!
+- Python 3.7+
+- Git (optional)
 
 **Steps:**
 ```bash
-# 1. Download and extract the repository
+# Clone the repository
 git clone https://github.com/praveenkay/keep-alive-windows.git
 cd keep-alive-windows
 
-# 2. Build the executable
-build_exe.bat
-
-# 3. Copy the .EXE
-# Location: dist/keepalive.exe
-# Now you can run it on any Windows PC without Python!
+# Run directly with Python
+python keepalive.py -d 1h -a
+# Or use GUI
+python keepalive_gui.py
+# Or use System Tray
+python keepalive_tray.py
+# Or use REST API
+python keepalive_api.py
 ```
 
-### Option 3: Pre-built .EXE Release
+### Option 3: Build Your Own .EXE
 
-Download directly from [Releases](https://github.com/praveenkay/keep-alive-windows/releases):
-- No installation needed
-- No Python required
-- Run directly on any Windows 7+ PC
+**Best for:** Users who want standalone executables
+
+**Requirements:**
+- Windows 7 or later
+- Python 3.7+
+- 10-15 minutes build time
+
+**Steps:**
+1. Clone the repository (see Option 2)
+2. Read: `BUILD_FOR_WINDOWS.md`
+3. Run: `python build_executables.py`
+4. Use the .EXE files from the `dist/` folder
+
+**Benefits:** Standalone .exe files, no Python needed after building
+
+### Troubleshooting Installation
+
+**"Python is not found"**
+- Install from: https://www.python.org/downloads/
+- Make sure to check "Add Python to PATH"
+- Restart your computer after installing
+- Verify: Open Command Prompt and type `python --version`
+
+**"This app can't run on your PC" (Windows 11)**
+- This means you need to install Python first
+- See "Install Python" step above
+- The launcher will automatically use Python scripts instead
+
+**"SmartScreen blocked this app"**
+- Click "More info" → "Run anyway"
+- Or install Python and use the Python version instead
 
 ---
 

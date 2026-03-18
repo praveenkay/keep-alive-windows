@@ -3,11 +3,28 @@ KEEP-ALIVE WINDOWS PORTABLE v2.0.0
 A lightweight Windows utility to prevent system sleep and keep Teams Active
 ================================================================================
 
+⚠️  IMPORTANT - WINDOWS 11 USERS
+================================
+This portable app requires Python 3.7+ installed on your system.
+
+IF YOU GET AN ERROR:
+  "This app can't run on your PC" or "Unable to validate publisher"
+
+SOLUTION:
+  1. Install Python from: https://www.python.org/downloads/
+  2. During installation, CHECK "Add Python to PATH"
+  3. Restart your computer
+  4. Run launcher.bat again
+
+Python is FREE and takes 2-3 minutes to install.
+
 QUICK START
 ===========
-1. Double-click: launcher.bat
-2. Choose your interface (CLI, GUI, Tray, or API)
-3. Start using Keep-Alive!
+1. Install Python (if not already installed) - see above
+2. Double-click: launcher.bat
+3. Choose your interface (CLI, GUI, Tray, or API)
+4. Select option and press Enter
+5. Keep-Alive is running!
 
 INTERFACES AVAILABLE
 ====================
@@ -58,21 +75,55 @@ REQUIREMENTS
 TROUBLESHOOTING
 ===============
 
-"Application not found" or "Cannot find Python":
-  → Use the executable versions (keepalive.exe, etc.)
-  → No Python installation needed!
+⚠️  "This app can't run on your PC" (Windows 11)
+  Problem: The .exe file tries to run when Python should be used
+  Solution: Install Python 3.7+ from https://www.python.org/downloads/
+  → During installation, CHECK "Add Python to PATH"
+  → The launcher.bat will automatically use Python scripts
 
-"Teams still shows Away":
-  → Make sure to use the -a flag for activity simulation
-  → CLI: keepalive.exe -d 1h -a
-  → GUI/Tray: Enable "Activity Simulation" checkbox
+❌ "Python is not installed or not found"
+  Problem: Python is not in your PATH
+  Solution 1: Install Python from https://www.python.org/downloads/
+    → Check "Add Python to PATH" during installation
+    → Restart your computer after installing
+  Solution 2: Verify Python is installed
+    → Open Command Prompt (Windows key + R, type cmd)
+    → Type: python --version
+    → You should see Python 3.7 or later
 
-"PC still sleeps":
-  → Verify the Keep-Alive window is open and shows "ACTIVE"
-  → Check that you haven't pressed Ctrl+C
-  → Try: keepalive.exe -d 1h
+⚠️  "Unable to validate the publisher" (Windows 11 SmartScreen)
+  Problem: Windows doesn't recognize the application
+  Solution: Click "More info" → "Run anyway"
+  → Or install Python and use the Python version instead
 
-More help: See README.md in the Other/Source/ folder
+❌ "Teams still shows Away"
+  Solution: Use activity simulation
+  → CLI: python keepalive.py -d 1h -a
+  → GUI: Enable "Activity Simulation" toggle
+  → Tray: Check "Activity Simulation" option
+
+❌ "PC still sleeps"
+  Problem: Keep-Alive may have stopped
+  Solution:
+  → Make sure the launcher window is still open
+  → Check you didn't press Ctrl+C
+  → Try: python keepalive.py -d 8h
+
+❌ "Required packages not found" (pystray, flask, etc.)
+  Solution: The launcher.bat will auto-install these
+  → For System Tray: requires pystray and Pillow
+  → For REST API: requires flask
+  → Internet connection needed for first run only
+
+❌ "Port 5000 already in use" (REST API)
+  Problem: Another app is using port 5000
+  Solution: Change the API port in keepalive_api.py line 15
+    or stop the other application using port 5000
+
+✓ Getting More Help
+  → Check README.md in Other/Source/ folder
+  → Visit: https://github.com/praveenkay/keep-alive-windows
+  → Report issues: https://github.com/praveenkay/keep-alive-windows/issues
 
 USAGE EXAMPLES
 ==============
