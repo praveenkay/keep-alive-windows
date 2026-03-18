@@ -9,6 +9,8 @@ Complete release history and feature overview for all versions.
 **Release Date:** 2026-03-18
 **Status:** ✅ STABLE
 **Type:** MAJOR RELEASE
+**Download:** [v2.0.0 Releases](https://github.com/praveenkay/keep-alive-windows/releases/tag/v2.0.0)
+**Assets:** KeepAlive-Portable-v2.0.0.zip + Source Code
 
 ### 🎯 Highlights
 
@@ -429,11 +431,19 @@ python keepalive_api.py
 
 ---
 
-## 📞 Support
+## 📞 Support & Downloads
 
-- **Documentation** - See README.md and GETTING_STARTED.md
-- **Issues** - https://github.com/praveenkay/keep-alive-windows/issues
-- **Releases** - https://github.com/praveenkay/keep-alive-windows/releases
+### 📥 Download Options
+- **Latest Release** - https://github.com/praveenkay/keep-alive-windows/releases
+- **v2.0.0 with API** - https://github.com/praveenkay/keep-alive-windows/releases/tag/v2.0.0
+- **v1.2.0 with Tray** - https://github.com/praveenkay/keep-alive-windows/releases/tag/v1.2.0
+- **v1.1.0 with GUI** - https://github.com/praveenkay/keep-alive-windows/releases/tag/v1.1.0
+
+### 📚 Getting Help
+- **Documentation** - See README.md and BUILD_FOR_WINDOWS.md
+- **Bug Reports** - https://github.com/praveenkay/keep-alive-windows/issues
+- **Feature Requests** - https://github.com/praveenkay/keep-alive-windows/discussions
+- **Portable Apps Community** - https://portableapps.com/
 
 ---
 
@@ -445,8 +455,35 @@ Original project: [keep-alive](https://github.com/stigoleg/keep-alive) by Stig O
 
 ---
 
+## 📦 Distribution Formats
+
+### Portable App
+**KeepAlive-Portable-v2.0.0.zip** - Recommended for most users
+- No installation required
+- Works on any Windows PC
+- Includes all 4 interfaces (CLI, GUI, Tray, API)
+- Follows PortableApps.com standards
+- Easy launcher menu
+
+### Standalone .EXE
+Build your own with:
+- `build_executables.py` - Automated build script
+- `BUILD_FOR_WINDOWS.md` - Step-by-step guide
+- Requirements: Python 3.7+ on Windows
+- Creates individual .exe files for each interface
+
+### Source Code
+- Python scripts included
+- Full source code on GitHub
+- MIT licensed for any use
+- Modify and redistribute as needed
+
+---
+
 **Version History Complete! 🎉**
 
-Current Latest: **v2.0.0**
+**Current Latest:** v2.0.0 (2026-03-18)
 
-Download now from: https://github.com/praveenkay/keep-alive-windows/releases
+**Total Interfaces:** 4 (CLI, GUI, System Tray, REST API)
+
+**Download:** https://github.com/praveenkay/keep-alive-windows/releases
