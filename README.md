@@ -6,11 +6,12 @@
 
 **A lightweight, portable Windows utility to prevent your system from sleeping and keep Microsoft Teams/Slack showing "Active"**
 
-[![GitHub Release](https://img.shields.io/badge/Release-v1.0.0-blue)](https://github.com/yourusername/keep-alive-windows/releases)
+[![GitHub Release](https://img.shields.io/badge/Release-v2.0.0-blue)](https://github.com/praveenkay/keep-alive-windows/releases)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.7+-blue)](https://www.python.org/)
 [![Windows](https://img.shields.io/badge/Windows-7%2B-blue)](https://www.microsoft.com/windows)
-[![Status](https://img.shields.io/badge/Status-Stable-brightgreen)](https://github.com/yourusername/keep-alive-windows)
+[![Status](https://img.shields.io/badge/Status-Stable-brightgreen)](https://github.com/praveenkay/keep-alive-windows)
+[![Versions](https://img.shields.io/badge/Versions-v1.0%20|%20v1.1%20|%20v1.2%20|%20v2.0-blue)](https://github.com/praveenkay/keep-alive-windows/releases)
 
 [🚀 Quick Start](#-quick-start) • [📚 Documentation](#-documentation) • [🔧 Installation](#-installation) • [💻 Usage](#-usage) • [🤝 Contributing](#-contributing)
 
@@ -43,6 +44,38 @@
 
 ## 🌟 Features
 
+### Multiple Interface Options
+
+#### 🖥️ Graphical User Interface (v1.1.0+)
+- Professional tkinter-based GUI window
+- Real-time progress display
+- Duration controls with dropdown
+- Activity simulation toggle
+- One-click operation
+- Live activity counter
+
+#### 🔔 System Tray Integration (v1.2.0+)
+- Quick access from taskbar
+- Right-click context menu
+- Visual status indicator
+- Duration quick-selection
+- Settings dialog
+- Log file access
+
+#### 🌐 Remote Control API (v2.0.0+)
+- REST API for remote control
+- HTTP endpoints for all operations
+- API key authentication
+- Real-time status monitoring
+- Configuration management
+- Built-in documentation
+
+#### 💻 Command-Line Interface (v1.0.0+)
+- Interactive menu mode
+- Powerful command-line flags
+- Batch script integration
+- Automation support
+
 ### Core Functionality
 - **System Sleep Prevention** - Uses Windows API for native integration
 - **Duration Control** - Run for 30 minutes, 8 hours, or indefinitely
@@ -55,17 +88,11 @@
 - **Configurable Intervals** - Adjust frequency (30-300 seconds)
 - **Intelligent Patterns** - Randomized to avoid detection
 
-### User Interface
-- **Interactive Mode** - Menu-driven selection for beginners
-- **Command-Line** - Powerful flags for automation
-- **Scheduled Tasks** - Windows Task Scheduler integration
-- **Desktop Shortcuts** - Easy one-click launching
-
-### Developer-Friendly
-- **Clean Code** - ~600 lines, well-documented Python
-- **Easy to Extend** - Modify for custom needs
-- **Build .EXE** - Create standalone executable in one click
-- **Cross-Platform** - Can run on Windows, macOS, Linux (with Python)
+### Distribution
+- **Portable Application** - Copy and run anywhere, no installation
+- **Python Version** - Requires Python 3.7+ and pyautogui
+- **.EXE Version** - Standalone executable, no dependencies
+- **Build Tools** - One-click .EXE creation with build_exe.bat
 
 ---
 
