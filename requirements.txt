@@ -1,0 +1,7 @@
+pyautogui==0.9.53
+PyGetWindow==0.0.9
+pymsgbox==1.0.9
+pyperclip==1.9.0
+pyscreeze==1.0.10
+pytweening==1.0.7
+pynput==1.7.6

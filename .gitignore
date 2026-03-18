@@ -1,0 +1,89 @@
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+*.pyc
+__pycache__/
+*.so
+*.egg
+*.exe
+*.dll
+*.dylib
+*.app/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.atom/
+
+# Python
+venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing and Coverage
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# Logs
+*.log
+logs/
+!keepalive.log
+
+# OS Files
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# User-specific
+.keepalive/
+debug.log
+*.tmp
+*.bak
+
+# Installer artifacts
+dist/
+build/
+*.egg-info/
+
+# IDE-specific
+.vscode/settings.json
+.idea/workspace.xml
+.idea/tasks.xml
+
+# Secrets and Credentials
+.env
+.env.local
+*.key
+*.pem
+secrets/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Backup files
+backup/
+*.backup
+*.bkp
+
+# Project-specific
+dist/
+build/
+*.whl

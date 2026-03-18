@@ -1,0 +1,294 @@
+================================================================================
+  KEEP-ALIVE PORTABLE WINDOWS APP v1.0.0
+================================================================================
+
+Welcome! This is a complete, production-ready portable Windows application
+based on: https://github.com/stigoleg/keep-alive
+
+WHAT IS THIS?
+=============
+Keep-Alive prevents your Windows PC from going to sleep and keeps Microsoft
+Teams/Slack showing "Active" instead of "Away" - even when you're not actively
+using the keyboard/mouse.
+
+QUICK START (3 STEPS)
+=====================
+
+1. DOUBLE-CLICK:  start.bat
+2. WAIT:         For it to start (first time: ~1-2 min to install Python)
+3. CHOOSE:       Duration or time until you want to stop
+4. DONE!         Your PC is now active!
+
+WHAT YOU GET
+============
+This folder contains:
+
+EXECUTABLE & LAUNCHER:
+  • start.bat              - Double-click to run (easiest method!)
+  • keepalive.py           - Main application (can be edited)
+  • requirements.txt       - Python dependencies list
+  • build_exe.bat          - Creates standalone .EXE (no Python needed)
+  • install_dependencies.bat - Auto-installs required packages
+
+DOCUMENTATION (Read in this order):
+  1. GETTING_STARTED.md    - Your first time guide (5 min read)
+  2. QUICK_START.md        - Common examples (5 min read)
+  3. README.md             - Complete reference
+  4. ADVANCED_SETUP.md     - Automation & scheduling
+  5. REPO_ANALYSIS.md      - Technical deep dive
+  6. INDEX.md              - Full file guide
+
+HELPERS:
+  • examples.bat           - Interactive menu of common scenarios
+  • LICENSE                - MIT License
+  • 00_START_HERE.txt      - This file!
+
+SYSTEM REQUIREMENTS
+===================
+For Python version:
+  • Windows 7 or later
+  • Python 3.7+ (will auto-install from internet, first time only)
+  • Internet connection (first run only, ~5 min)
+
+For standalone .EXE:
+  • Windows 7 or later
+  • Nothing else!
+
+FIRST TIME SETUP
+================
+1. Extract this folder to anywhere you want (e.g., C:\Tools\keep-alive)
+2. Double-click start.bat
+3. Wait for Python to install (first time only, 1-2 minutes)
+4. Choose your scenario
+5. Done!
+
+COMMON SCENARIOS
+================
+
+[ Work Day ]
+  • Select: Option 2 (until specific time)
+  • Time: 17:00
+  • Activity: y
+  → Teams will show "Active" until 5 PM
+
+[ Long Download ]
+  • Select: Option 3 (indefinite)
+  • Activity: n
+  → PC won't sleep during download
+
+[ Meetings ]
+  • Select: Option 1 (specific duration)
+  • Duration: 2h
+  • Activity: y
+  → Teams active for 2 hours
+
+[ Overnight Backup ]
+  • Select: Option 1 (specific duration)
+  • Duration: 8h
+  • Activity: n
+  → PC stays awake without visible activity
+
+COMMAND-LINE EXAMPLES
+=====================
+In the folder where start.bat is located:
+
+  start.bat                    # Interactive mode (choose options)
+  start.bat -d 1h -a          # Keep active 1 hour with Teams activity
+  start.bat -c 17:00 -a       # Until 5 PM with Teams activity
+  start.bat -d 30m            # Keep active 30 min (no activity simulation)
+  start.bat -d 2h -a -i 60    # 2 hours, activity every 60 seconds
+
+FLAGS:
+  -d <duration>    Duration: 1h, 30m, 2h30m, etc.
+  -c <time>        Until time: 17:00, 5:30pm, etc.
+  -a               Simulate activity (mouse/keyboard - keeps Teams active)
+  -i <seconds>     Activity interval (default: 50 seconds)
+
+KEY FEATURES
+============
+✓ Prevent system sleep
+✓ Keep Teams/Slack showing Active
+✓ Specify duration or deadline
+✓ Optional activity simulation
+✓ Detailed logging
+✓ Real-time status display
+✓ Cross-platform compatible
+✓ Completely portable (no installation)
+✓ No registry changes
+✓ Open source code
+✓ Zero data collection
+
+CREATING A STANDALONE .EXE
+===========================
+If you want to use Keep-Alive without Python installed:
+
+1. Double-click: build_exe.bat
+2. Wait for build to complete (~2 minutes)
+3. Find keepalive.exe in the "dist" folder
+4. Copy it anywhere and run it!
+
+Now you can:
+  • Email it to colleagues
+  • Copy to USB drive
+  • Run on any Windows PC
+  • No Python installation needed!
+
+MAKING IT EASIER
+================
+
+Create Desktop Shortcut:
+  1. Right-click start.bat
+  2. Select "Create Shortcut"
+  3. Now you have a desktop icon to double-click
+
+Pin to Taskbar:
+  1. Right-click start.bat
+  2. "Pin to Quick Access"
+  3. Now it's in your Quick Access folder
+
+Auto-start at Login:
+  1. Press Win+R
+  2. Type: shell:startup
+  3. Copy start.bat into that folder
+  4. It will auto-run when you log in
+
+TROUBLESHOOTING
+===============
+
+"Python is not installed"
+→ Install from https://www.python.org/downloads/
+→ Check "Add Python to PATH" during install
+→ Restart and try again
+
+"Activity didn't install"
+→ Run: install_dependencies.bat
+→ Or in Command Prompt: python -m pip install pyautogui
+
+"Teams still shows Away"
+→ Make sure you used: start.bat -a (activity flag)
+→ Activity simulation MUST be enabled
+
+"PC still sleeps"
+→ Check if Keep-Alive window is open and showing "ACTIVE"
+→ Make sure you didn't press Ctrl+C
+→ Try: start.bat (without other flags)
+
+Can't build .exe
+→ Run: install_dependencies.bat
+→ Then try: build_exe.bat again
+
+READING DOCUMENTATION
+=====================
+
+Time pressed? (5 minutes)
+→ Read: GETTING_STARTED.md
+
+Want examples? (10 minutes)
+→ Read: QUICK_START.md or run examples.bat
+
+Want complete guide? (30 minutes)
+→ Read: README.md
+
+Want to automate? (1 hour)
+→ Read: ADVANCED_SETUP.md
+
+Curious about code? (2+ hours)
+→ Read: REPO_ANALYSIS.md and keepalive.py
+
+NEXT STEPS
+==========
+
+Beginner:
+  1. Read: GETTING_STARTED.md
+  2. Run: start.bat
+  3. Done!
+
+Power User:
+  1. Read: QUICK_START.md
+  2. Read: README.md
+  3. Try command-line: start.bat -d 1h -a
+  4. Create scheduled task (ADVANCED_SETUP.md)
+
+Developer:
+  1. Read: REPO_ANALYSIS.md
+  2. Edit: keepalive.py
+  3. Run: build_exe.bat
+  4. Distribute your custom version!
+
+SECURITY & PRIVACY
+==================
+✓ All code is visible (open source)
+✓ No internet connection required (except first setup)
+✓ No data collection
+✓ No malware or tracking
+✓ Uses standard Windows APIs
+✓ Completely reversible (just close/delete)
+✓ No system file modifications
+✓ No registry changes
+
+COMPATIBILITY
+=============
+✓ Windows 7, 8, 10, 11
+✓ Both 32-bit and 64-bit systems
+✓ Works with Teams, Slack, Zoom, Discord, etc.
+✓ Works with laptop and desktop
+✓ Works with USB drives
+✓ Works remotely (VPN, RDP, etc.)
+
+SUPPORT
+=======
+For help:
+  1. Check README.md Troubleshooting section
+  2. Check QUICK_START.md Examples
+  3. Check GETTING_STARTED.md
+  4. Look at the log: %USERPROFILE%\.keepalive\keepalive.log
+  5. Original project: https://github.com/stigoleg/keep-alive
+
+TIPS & TRICKS
+=============
+1. Double-click start.bat for interactive mode
+2. Use -a flag to keep Teams/Slack active
+3. Create shortcuts for your favorite commands
+4. Schedule to run automatically (see ADVANCED_SETUP.md)
+5. Build .EXE for portable use anywhere
+6. Check the log file to see activity details
+7. Press Ctrl+C anytime to stop
+8. You can run multiple instances if needed
+
+UNINSTALL
+=========
+Just delete the folder! Nothing is installed, no registry entries,
+completely clean removal.
+
+LICENSING
+=========
+MIT License - See LICENSE file
+Original project: https://github.com/stigoleg/keep-alive
+
+ABOUT THIS VERSION
+==================
+Based on the excellent keep-alive project by Stig Ole Grønn.
+
+This Python port maintains all functionality while being:
+  • More accessible to modify
+  • Easier to understand
+  • Cross-platform compatible
+  • Suitable for users without Go
+
+================================================================================
+                        READY TO GET STARTED?
+================================================================================
+
+EASIEST WAY:
+  1. Double-click: start.bat
+  2. Choose an option
+  3. Done!
+
+FOR MORE INFO:
+  • Read: GETTING_STARTED.md (this will take 5 minutes)
+  • Run: examples.bat (interactive menu)
+  • Open: README.md (complete guide)
+
+THAT'S IT! Enjoy Keep-Alive! 🚀
+
+================================================================================
