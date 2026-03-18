@@ -5,6 +5,109 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-03-18
+
+### Added
+
+#### Remote Control API
+- 🌐 **REST API Server** - Control Keep-Alive via HTTP endpoints
+- 🔑 **API Key Authentication** - Secure endpoint access
+- 📊 **Status Endpoint** - Real-time status monitoring
+- 🎮 **Control Endpoints** - Start, stop, and simulate activity remotely
+- 📝 **Logging Endpoints** - Retrieve activity logs
+- 🔧 **Configuration API** - Remote configuration management
+- 📖 **API Documentation** - Built-in API docs endpoint
+- 🏥 **Health Check** - Monitor API server health
+
+#### Additional Features
+- ✨ **Webhook Support** - Event-based callbacks (planned)
+- ✨ **Docker Support** - Containerized deployment (planned)
+- ✨ **Multiple API Versions** - Versioned API endpoints
+
+### Technical
+- Python Flask framework for API
+- JSON request/response format
+- CORS support for cross-origin requests
+- Comprehensive error handling
+- Port: 5000 (configurable)
+
+### Documentation
+- Complete API reference
+- Usage examples
+- Authentication guide
+- Integration examples
+
+---
+
+## [1.2.0] - 2026-03-18
+
+### Added
+
+#### System Tray Integration
+- 🔔 **System Tray Icon** - Quick access from taskbar
+- 📋 **Context Menu** - Right-click menu for quick actions
+- ⚡ **Quick Toggle** - Start/stop from system tray
+- 🎯 **Duration Menu** - Quick duration selection (30min, 1h, 2h, indefinite)
+- 👁️ **Status Indicator** - Visual indication of active/inactive state
+- 🔧 **Settings Dialog** - Quick settings access
+- 📜 **View Logs** - Quick access to activity logs
+
+#### Features
+- Minimize to system tray
+- Show/hide main window from tray
+- Tray notifications for status changes
+- Persistent state across sessions
+
+### Dependencies
+- Optional: pystray, Pillow
+
+### Documentation
+- System tray usage guide
+- Integration instructions
+- Configuration options
+
+---
+
+## [1.1.0] - 2026-03-18
+
+### Added
+
+#### Graphical User Interface
+- 🖥️ **Native GUI Window** - Professional tkinter interface
+- 🎚️ **Duration Controls** - Easy duration and unit selection
+- ⏱️ **Real-time Progress** - Progress bar with time display
+- 📊 **Status Dashboard** - Live activity counter
+- ✅ **Options Panel** - Toggle activity simulation
+- 🎯 **Quick Start** - One-click operation
+- 🔄 **Auto-update Display** - Real-time status updates
+
+#### Features
+- Interactive duration selection (minutes/hours/indefinite)
+- Activity interval adjustment
+- Visual status indicator (green/red)
+- Window controls (start/stop buttons)
+- Built-in help and information panel
+- Responsive design
+
+### UI Components
+- Status section with visual indicators
+- Duration input with dropdown
+- Options checkboxes
+- Control buttons
+- Progress bar
+- Time display
+- Activity counter
+
+### Dependencies
+- Tkinter (built-in with Python)
+
+### Documentation
+- GUI quick start guide
+- Feature overview
+- Screenshot guides
+
+---
+
 ## [1.0.0] - 2026-03-18
 
 ### Added
