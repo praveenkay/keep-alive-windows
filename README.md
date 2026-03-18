@@ -139,7 +139,7 @@ start.bat
 **Steps:**
 ```bash
 # 1. Download and extract the repository
-git clone https://github.com/yourusername/keep-alive-windows.git
+git clone https://github.com/praveenkay/keep-alive-windows.git
 cd keep-alive-windows
 
 # 2. Run the launcher
@@ -159,7 +159,7 @@ start.bat
 **Steps:**
 ```bash
 # 1. Download and extract the repository
-git clone https://github.com/yourusername/keep-alive-windows.git
+git clone https://github.com/praveenkay/keep-alive-windows.git
 cd keep-alive-windows
 
 # 2. Build the executable
@@ -172,7 +172,7 @@ build_exe.bat
 
 ### Option 3: Pre-built .EXE Release
 
-Download directly from [Releases](https://github.com/yourusername/keep-alive-windows/releases):
+Download directly from [Releases](https://github.com/praveenkay/keep-alive-windows/releases):
 - No installation needed
 - No Python required
 - Run directly on any Windows 7+ PC
@@ -291,7 +291,7 @@ Comprehensive documentation is included:
 
 **Method 2: Git Clone**
 ```bash
-git clone https://github.com/yourusername/keep-alive-windows.git
+git clone https://github.com/praveenkay/keep-alive-windows.git
 cd keep-alive-windows
 start.bat
 ```
@@ -484,14 +484,18 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ## 🎯 Roadmap
 
-- [x] Core keep-alive functionality
-- [x] Activity simulation
-- [x] Command-line interface
-- [x] Logging system
-- [x] Build .EXE tool
-- [ ] GUI interface (planned)
-- [ ] System tray integration (planned)
-- [ ] Remote control API (planned)
+- [x] Core keep-alive functionality (v1.0.0)
+- [x] Activity simulation (v1.0.0)
+- [x] Command-line interface (v1.0.0)
+- [x] Logging system (v1.0.0)
+- [x] Build .EXE tool (v1.0.0)
+- [x] GUI interface (v1.1.0)
+- [x] System tray integration (v1.2.0)
+- [x] Remote control API (v2.0.0)
+- [ ] Webhook support (v2.1.0 - planned)
+- [ ] Docker support (v2.2.0 - planned)
+- [ ] Mobile app (v3.0.0 - planned)
+- [ ] Web dashboard (v3.1.0 - planned)
 
 ---
 
@@ -515,9 +519,9 @@ If you find this useful, please consider giving it a ⭐ to help others discover
 ## 📧 Contact
 
 For questions or feedback:
-- 🐛 [Report Issues](https://github.com/yourusername/keep-alive-windows/issues)
-- 💬 [Discussions](https://github.com/yourusername/keep-alive-windows/discussions)
-- 📝 [Pull Requests](https://github.com/yourusername/keep-alive-windows/pulls)
+- 🐛 [Report Issues](https://github.com/praveenkay/keep-alive-windows/issues)
+- 💬 [Discussions](https://github.com/praveenkay/keep-alive-windows/discussions)
+- 📝 [Pull Requests](https://github.com/praveenkay/keep-alive-windows/pulls)
 
 ---
 
