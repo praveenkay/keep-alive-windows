@@ -1,0 +1,144 @@
+================================================================================
+KEEP-ALIVE WINDOWS PORTABLE - START HERE!
+================================================================================
+
+⭐ IMPORTANT: READ THIS FIRST ⭐
+
+This portable app requires Python to run. It's free and takes 5 minutes to install.
+
+================================================================================
+QUICK START (3 Steps)
+================================================================================
+
+STEP 1: Install Python (one-time, 5 minutes)
+-----------
+If you don't have Python installed:
+
+1. Go to: https://www.python.org/downloads/
+2. Click the big yellow "Download Python" button
+3. Run the installer
+4. ☑️ CHECK "Add Python to PATH" - THIS IS IMPORTANT!
+5. Click "Install Now"
+6. Restart your computer
+
+STEP 2: Run the Launcher
+-----------
+Double-click this file:
+    → launcher.bat
+
+DO NOT run KeepAliveWindows.exe (that file is just for the app info)
+RUN: launcher.bat instead!
+
+STEP 3: Choose Your Interface
+-----------
+After running launcher.bat, you'll see a menu:
+
+1. CLI (Command-Line) - For automation
+2. GUI (Graphical) - Easy to use
+3. Tray (System Tray) - Runs in background
+4. API (REST API) - For integration
+
+Select 1-4 and press Enter. Done! ✅
+
+================================================================================
+IF YOU GET AN ERROR
+================================================================================
+
+Error: "Windows protected your PC" or "Unable to validate publisher"
+→ Click "Run anyway" to proceed
+
+Error: "This app can't run on your PC"
+→ Python is not installed
+→ Follow STEP 1 above to install Python
+→ Make sure to check "Add Python to PATH"
+→ Restart your computer
+→ Then try again
+
+Error: "Python is not installed or not found"
+→ Python is not in your PATH
+→ Uninstall Python completely
+→ Restart your computer
+→ Reinstall Python, making sure to check "Add Python to PATH"
+→ Restart again
+→ Try launcher.bat again
+
+================================================================================
+WHICH FILE TO RUN?
+================================================================================
+
+✅ CORRECT: Run launcher.bat
+   → This is the smart launcher that starts everything
+   → Shows you a menu of interfaces to choose from
+
+❌ WRONG: Don't run KeepAliveWindows.exe
+   → This is just app info (PortableApps.com format)
+   → It won't work - it's a placeholder
+
+✅ CORRECT: After launcher.bat, choose your interface
+   → CLI: Full control via command-line
+   → GUI: Easy graphical interface
+   → Tray: Runs in system taskbar
+   → API: HTTP server for remote control
+
+================================================================================
+DETAILED HELP
+================================================================================
+
+For detailed setup instructions, see:
+  → WINDOWS_11_SETUP.md (Windows 11 users)
+  → README_PORTABLE.txt (Full portable app guide)
+  → README.md (Complete documentation)
+
+================================================================================
+QUICK REFERENCE
+================================================================================
+
+📍 Where to find files:
+   ├─ launcher.bat          ← RUN THIS FILE! ⭐
+   ├─ START_HERE.txt        ← You are here
+   ├─ App/
+   │  └─ AppFiles/
+   │     ├─ keepalive.py          (CLI interface)
+   │     ├─ keepalive_gui.py       (GUI interface)
+   │     ├─ keepalive_tray.py      (System Tray)
+   │     └─ keepalive_api.py       (REST API)
+   ├─ Other/
+   │  └─ Source/
+   │     ├─ README.md
+   │     ├─ CHANGELOG.md
+   │     └─ LICENSE
+
+🔧 Common Uses:
+   - Keep Teams/Slack showing "Active"
+   - Prevent PC from sleeping during downloads
+   - Keep awake during meetings
+   - Automate sleep prevention
+
+⚙️ Required Software:
+   - Windows 7, 8, 10, or 11
+   - Python 3.7+ (FREE from python.org)
+   - Internet (for first setup only)
+
+📞 Support:
+   - GitHub: https://github.com/praveenkay/keep-alive-windows
+   - Issues: https://github.com/praveenkay/keep-alive-windows/issues
+
+================================================================================
+SUMMARY
+================================================================================
+
+1. Install Python from python.org (check "Add Python to PATH")
+2. Restart your computer
+3. Double-click launcher.bat
+4. Choose your interface
+5. Enjoy Keep-Alive! 🎉
+
+That's it! Simple as that.
+
+Questions? See README_PORTABLE.txt for full documentation.
+
+================================================================================
+Version: 2.0.0
+Last Updated: 2026-03-18
+Status: Stable ✅
+================================================================================
